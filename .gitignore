@@ -1,0 +1,5 @@
+.env
+.venv/
+weather2.0.csv
+__pycache__
+*.pyc
