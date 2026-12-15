@@ -135,6 +135,12 @@ airflow dags backfill -s 2026-12-09 -e 2026-12-13 weather_daily
 
 **Note:** the Airflow metadata database (SQLite) is separate from the application database (`test1`). Airflow only connects to `test1` inside the `load` and `refresh` tasks, using the same `.env` file.
 
+## Screenshots
+
+![DAG Graph](docs/screenshots/dag-graph.png)
+
+![DAG Grid](docs/screenshots/dag-grid.png)
+
 ## What's Done / What's Next
 
 **Done:**
