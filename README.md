@@ -137,9 +137,9 @@ airflow dags backfill -s 2026-12-09 -e 2026-12-13 weather_daily
 
 ## Screenshots
 
-![DAG Graph](docs/screenshots/dag_graph.png)
+![DAG Graph](docs/screenshots/dag_graph.jpg)
 
-![DAG Grid](docs/screenshots/dag_grid.png)
+![DAG Grid](docs/screenshots/dag_grid.jpg)
 
 ## What's Done / What's Next
 
