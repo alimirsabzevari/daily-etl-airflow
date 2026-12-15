@@ -3,3 +3,4 @@
 weather2.0.csv
 __pycache__
 *.pyc
+weather_raw_*.json
